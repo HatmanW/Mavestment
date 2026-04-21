@@ -1,0 +1,41 @@
+# IDEs
+.idea/
+.vscode/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.log
+*.pot
+
+# Django local/dev files
+db.sqlite3
+media/
+staticfiles/
+local_settings.py
+
+# Environment / secrets
+.env
+.env.*
+*.env
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Test/cache tooling
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Optional: ignore migrations only during early dev/team prototyping
+# Comment these out if you want migrations committed, which is usually better
+# **/migrations/**
+# !**/migrations/__init__.py
